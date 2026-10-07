@@ -1,2 +1,2 @@
 Welcome to the Repo-7 wiki!
-<img width="1080" height="500" alt="WhatsApp Image 2026-10-01 at 4 17 24 PM" src="https://github.com/user-attachments/assets/a6d96113-46f9-492c-b111-b1fe6b4b2172" />
+<img width="1080" height="505" alt="WhatsApp Image 2026-10-01 at 4 17 24 PM" src="https://github.com/user-attachments/assets/a6d96113-46f9-492c-b111-b1fe6b4b2172" />
